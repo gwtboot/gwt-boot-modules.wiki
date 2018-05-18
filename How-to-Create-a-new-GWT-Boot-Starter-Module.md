@@ -7,4 +7,7 @@ In this page you will find a description of how to extend GWT Boot with a new St
    * Create a GWT Module file for your Starter Module, example: [gwt.xml](https://github.com/gwtboot/gwt-boot-modules/blob/master/gwt-boot-starters/gwt-boot-starter-ui-domino/src/main/resources/com/github/gwtboot/starter/DominoStarter.gwt.xml).
 * Now you are done for your Starter Module.
 * The next step is to build an example to test your Starter Module. Please take a look at [GWT Boot Samples](https://github.com/gwtboot/gwt-boot-samples)
-* After finish testing the Starter Module you need to add your Starter Module into the [documentation](https://github.com/gwtboot/gwt-boot-modules/blob/master/README.md)
+* After finishing the test of the Starter Module you need to add your Starter Module into the [documentation](https://github.com/gwtboot/gwt-boot-modules/blob/master/README.md)
+* That's it!
+
+Again, the main idea of GWT Boot Starter Modules is to offer the developers that all the dependent libraries can work together seamlessly, so we need to test them rigorously.
