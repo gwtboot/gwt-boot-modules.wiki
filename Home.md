@@ -1,1 +1,1 @@
-Welcome to the gwt-boot-modules wiki!
+Welcome to the GWT Boot Modules Wiki!
