@@ -10,4 +10,4 @@ In this page you will find a description of how to extend GWT Boot with a new St
 * After finishing the test of the Starter Module you need to add your Starter Module into the [documentation](https://github.com/gwtboot/gwt-boot-modules/blob/master/README.md)
 * That's it!
 
-Again, the main idea of GWT Boot Starter Modules is to offer the developers that all the dependent libraries can work together seamlessly, so we need to test them rigorously.
+Again, the main idea of GWT Boot Starter Modules is to offer the developers that **all the dependent libraries can work together seamlessly**, so we need to test them rigorously.
